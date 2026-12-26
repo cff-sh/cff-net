@@ -1,0 +1,2 @@
+let print_copyright () =
+  print "Copyright (c) 2026 Allexander Bergmans. All Rights Reserved."

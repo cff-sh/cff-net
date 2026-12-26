@@ -1,0 +1,6 @@
+mod Lib
+
+use Crate.Lib.Copyright.print_copyright
+
+let main () =
+  print_copyright
